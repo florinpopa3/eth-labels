@@ -106,7 +106,7 @@
       `Finished Etherscan userscripts for tag "phish-hack". Check console for csv`
     );
     console.log(JSON.stringify(hacks));
-    console.log(JSON.stringify(createCSVData));
+    console.log(createCSVData);
   }
 
   run();
